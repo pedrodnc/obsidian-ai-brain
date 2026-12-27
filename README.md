@@ -24,3 +24,7 @@ The Windows junction test needs permission to create a temporary directory junct
 ## How it works
 
 The saver checks Markdown metadata, path boundaries and readback. A receipt records each operation so retries can reconcile uncertain results. The pending queue tracks drafts separately from verified saves. Review a proposal before moving a note. Keep the vault, outbox, backups, logs and keys outside this repository.
+
+## License
+
+[MIT](LICENSE)
